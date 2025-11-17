@@ -60,3 +60,32 @@ Type `exit` or `quit` to end the session.
 - `requirements.txt` – Python dependencies.
 - `speech.txt` – Provided Ambedkar excerpt used as the only knowledge source.
 - `README.md` – Setup and usage instructions.
+
+
+## Assignment 2 – Evaluation
+
+This repository also contains an evaluation framework for the RAG system.
+
+### Files
+
+- `corpus/` – 6 text documents of Ambedkar's works.
+- `test_dataset.json` – 25 predefined Q&A pairs.
+- `evaluation.py` – runs retrieval + answer quality evaluation for 3 chunking strategies.
+- `test_results.json` – JSON output of the evaluation.
+- `results_analysis.md` – written analysis and recommendations.
+
+### Running the evaluation
+
+python -m venv .venv
+source .venv/bin/activate # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+python -m nltk.downloader punkt
+
+Ensure Ollama is installed and mistral model is pulled:
+ollama pull mistral
+Then run:
+python evaluation.py
+
+text
+
+This will generate `test_results.json` and you can read the analysis in `results_analysis.md`.
