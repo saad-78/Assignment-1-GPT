@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# Logs / local junk
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Editor configs (local only)
+.vscode/
+.idea/
